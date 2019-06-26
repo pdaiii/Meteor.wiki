@@ -1,0 +1,65 @@
+# **Database Schema**
+
+# **Users**
+| column name | data type | details |
+| --- | --- | --- |
+| id | integer | not null, primary key | 
+| username | string | not null, indexed, unique |
+| email | string | not null, indexed, unique |
+| password_digest | string | not null |
+| session_token | string | not null, indexed, unique |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+* index on username, unique: true
+* index on email, unique: true
+* index on session_token, unique: true
+
+# **Stories**
+| column name | data type | details |
+| --- | --- | --- |
+| id | integer | not null, primary key | 
+| title | string | not null, unique |
+| body | text | not null |
+| author_id | integer | not null, indexed, foreign key |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+* author_id references Users
+* index on author_id
+
+# **Responses**
+| column name | data type | details |
+| --- | --- | --- |
+| id | integer | not null, primary key | 
+| body | text | not null |
+| story_id | integer | not null, indexed, foreign key |
+| author_id | integer | not null, indexed, foreign key |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+* story_id references Stories
+* author_id references Users
+* index on [story_id, author_id], unique: true
+
+# **Follows**
+| column name | data type | details |
+| --- | --- | --- |
+| id | integer | not null, primary key | 
+| followee_id | integer | not null, indexed, foreign key |
+| follower_id | integer | not null, indexed, foreign key |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+* followee_id references Users
+* follower_id references Users
+* index on [followee_id, follower_id], unique: true
+
+# **Claps**
+| column name | data type | details |
+| --- | --- | --- |
+| id | integer | not null, primary key | 
+| user_id | integer | not null, indexed, foreign key |
+| story_id | integer | not null, indexed, foreign key |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+* user_id references Users
+* story_id references Stories
+* index on user_id
+* index on story_id
