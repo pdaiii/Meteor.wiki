@@ -36,11 +36,14 @@
 | body | text | not null |
 | story_id | integer | not null, indexed, foreign key |
 | author_id | integer | not null, indexed, foreign key |
+| clap_ids | integer | indexed, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 * story_id references Stories
 * author_id references Users
+* clap_ids references Claps
 * index on [story_id, author_id], unique: true
+*index on claps, unique: true
 
 # **Follows**
 | column name | data type | details |
