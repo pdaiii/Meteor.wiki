@@ -53,7 +53,7 @@
 * author_id references Users
 * clap_ids references Claps
 * index on [story_id, author_id], unique: true
-*index on claps, unique: true
+* index on claps, unique: true
 
 # **Follows**
 | column name | data type | details |
