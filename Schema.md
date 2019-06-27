@@ -21,9 +21,11 @@
 | title | string | unique |
 | body | text |  |
 | author_id | integer | not null, indexed, foreign key |
+| tag_ids | integer | indexed, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 * author_id references Users
+* tag_ids references Tags
 * index on author_id
 * index on tag_ids
 
