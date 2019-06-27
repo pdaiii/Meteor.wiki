@@ -18,7 +18,7 @@
 | column name | data type | details |
 | --- | --- | --- |
 | id | integer | not null, primary key | 
-| title | string | unique |
+| title | string | not null, unique |
 | body | text |  |
 | author_id | integer | not null, indexed, foreign key |
 | tag_ids | integer | indexed, foreign key |
@@ -38,6 +38,12 @@
 | updated_at | datetime | not null |
 * story_idx references Stories
 * index on story_id
+
+# **Story Tags**
+| column name | data type | details |
+| --- | --- | --- |
+| id | integer | not null, primary key | 
+
 
 # **Responses**
 | column name | data type | details |
@@ -73,9 +79,11 @@
 | id | integer | not null, primary key | 
 | user_id | integer | not null, indexed, foreign key |
 | story_id | integer | not null, indexed, foreign key |
+| response_id | integer | not null, indexed, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 * user_id references Users
 * story_id references Stories
+* response_id references Responses
 * index on user_id
 * index on story_id
