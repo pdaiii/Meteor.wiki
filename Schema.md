@@ -18,13 +18,14 @@
 | column name | data type | details |
 | --- | --- | --- |
 | id | integer | not null, primary key | 
-| title | string | not null, unique |
-| body | text | not null |
+| title | string | unique |
+| body | text |  |
 | author_id | integer | not null, indexed, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 * author_id references Users
 * index on author_id
+* index on tag_ids
 
 # **Responses**
 | column name | data type | details |
