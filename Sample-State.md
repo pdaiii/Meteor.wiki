@@ -33,10 +33,19 @@
       }
     },
     responses: {
-
+      1: {
+        id: 1,
+        body: 'This is my comment',
+        story_id: 1,
+        author_id: 1
+      }
     },
     follows: {
-
+      1: {
+        id: 1,
+        followee_id: 2,
+        follower_id: 1
+      }
     },
     claps: {
       1: {
