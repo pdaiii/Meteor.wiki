@@ -1,3 +1,4 @@
+```js
 {
   entities: {
     stories: {
@@ -63,3 +64,4 @@
   },
   session: { currentUserId: 1 }
 }
+```
