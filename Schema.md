@@ -29,6 +29,16 @@
 * index on author_id
 * index on tag_ids
 
+# **Tags**
+| column name | data type | details |
+| --- | --- | --- |
+| id | integer | not null, primary key | 
+| story_id | integer | unique, foreign key |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+* story_idx references Stories
+* index on story_id
+
 # **Responses**
 | column name | data type | details |
 | --- | --- | --- |
