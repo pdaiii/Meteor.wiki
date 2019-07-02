@@ -23,9 +23,8 @@
 | author_id | integer | not null, indexed, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
-* author_id references Users
-* index on author_id
-* index on tag_ids
+* `author_id` references `users`
+* index on `author_id`
 
 # **`tags`**
 | Column name | Data type | Details |
@@ -35,8 +34,8 @@
 | story_id | integer | unique, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
-* story_id references Stories
-* index on story_id
+* `story_id` references `stories`
+* index on `story_id`
 
 # **`responses`**
 | Column name | Data type | Details |
@@ -45,14 +44,11 @@
 | body | text | not null |
 | story_id | integer | not null, indexed, foreign key |
 | author_id | integer | not null, indexed, foreign key |
-| clap_ids | integer | indexed, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
-* story_id references Stories
-* author_id references Users
-* clap_ids references Claps
+* `story_id` references `stories`
+* `author_id` references `users`
 * index on [story_id, author_id], unique: true
-* index on claps, unique: true
 
 # **`follows`**
 | Column name | Data type | Details |
@@ -62,21 +58,18 @@
 | follower_id | integer | not null, indexed, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
-* followee_id references Users
-* follower_id references Users
+* `followee_id` references `users`
+* `follower_id` references `users`
 * index on [followee_id, follower_id], unique: true
 
 # **`claps`**
 | Column name | Data type | Details |
 | --- | --- | --- |
 | id | integer | not null, primary key | 
-| user_id | integer | not null, indexed, foreign key |
 | story_id | integer | not null, indexed, foreign key |
 | response_id | integer | not null, indexed, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
-* user_id references Users
-* story_id references Stories
-* response_id references Responses
-* index on user_id
-* index on story_id
+* `story_id` references `stories`
+* `response_id` references `responses`
+* index on [story_id, response_id], unique: true
