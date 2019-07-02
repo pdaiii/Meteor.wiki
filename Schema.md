@@ -84,3 +84,5 @@
 * `followee_id` references `users`
 * `follower_id` references `users`
 * index on [`followee_id`, `follower_id`], unique: true
+
+# **Associations**
