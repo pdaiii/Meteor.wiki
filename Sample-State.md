@@ -55,6 +55,9 @@
         storyId: 2
       }
     }
+    tags {
+      storyId: 1
+    }
   },
   ui: {
     loading: true/false
