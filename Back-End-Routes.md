@@ -20,6 +20,6 @@
 * `DELETE /api/stories/:id` - remove a story
 
 ## **`responses`**
-* `POST /api/stories` - creates a new comment
-* `PATCH /api/stories/:id` - updates a comment
-* `DELETE /api/stories/:id` - remove a comment
+* `POST /api/stories/:id/responses` - creates a new comment
+* `PATCH /api/responses/:id` - updates a comment
+* `DELETE /api/responses/:id` - remove a comment
