@@ -1,6 +1,6 @@
 # **Database Schema**
 
-# **`users`**
+## **`users`**
 | Column name | Data type | Details |
 | --- | --- | --- |
 | id | integer | not null, primary key | 
@@ -14,7 +14,7 @@
 * index on email, unique: true
 * index on session_token, unique: true
 
-# **`stories`**
+## **`stories`**
 | Column name | Data type | Details |
 | --- | --- | --- |
 | id | integer | not null, primary key | 
@@ -26,7 +26,7 @@
 * `author_id` references `users`
 * index on `author_id`
 
-# **`story claps`**
+## **`story claps`**
 | Column name | Data type | Details |
 | --- | --- | --- |
 | id | integer | not null, primary key | 
@@ -38,7 +38,7 @@
 * `story_id` references `story`
 * index on [`clapper_id`, `story_id`], unique: true
 
-# **`tags`**
+## **`tags`**
 | Column name | Data type | Details |
 | --- | --- | --- |
 | id | integer | not null, primary key | 
@@ -49,7 +49,7 @@
 * `story_id` references `stories`
 * index on `story_id`
 
-# **`responses`**
+## **`responses`**
 | Column name | Data type | Details |
 | --- | --- | --- |
 | id | integer | not null, primary key | 
@@ -61,7 +61,7 @@
 * `story_id` references `stories`
 * `author_id` references `users`
 
-# **`response claps`**
+## **`response claps`**
 | Column name | Data type | Details |
 | --- | --- | --- |
 | id | integer | not null, primary key | 
@@ -73,7 +73,7 @@
 * `response_id` references `responses`
 * index on [`clapper_id`, `response_id`], unique: true
 
-# **`follows`**
+## **`follows`**
 | Column name | Data type | Details |
 | --- | --- | --- |
 | id | integer | not null, primary key | 
@@ -85,4 +85,4 @@
 * `follower_id` references `users`
 * index on [`followee_id`, `follower_id`], unique: true
 
-# **Associations**
+# **`Associations`**
