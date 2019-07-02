@@ -5,6 +5,7 @@ Meteor (Medium clone) is a social media application that enables users to write 
 ### **1. Hosting on Heroku (07/03/2019)**
 
 ### **2. New account creation, login, and guest/demo login (07/04/2019, 2 days)**
+* More details
 
 ### **3. Stories (07/06/2019, 2 days)**
 * Logged in users can create stories
