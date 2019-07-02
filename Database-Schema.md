@@ -86,3 +86,11 @@
 * index on [`followee_id`, `follower_id`], unique: true
 
 # **`Associations`**
+## **`users`**
+## **`follows`**
+| Association | Primary Key | Foreign Key | Class Name |
+| --- | --- | --- | --- |
+| has_many :stories | :id | :author_id | :story |
+| has_many :story_claps | :id | :author_id | :story |
+| has_many :responses | :id | :author_id | :story |
+| has_many :response_claps | :id | :author_id | :story |
