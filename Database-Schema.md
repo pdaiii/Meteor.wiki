@@ -60,6 +60,7 @@
 | updated_at | datetime | not null |
 * `story_id` references `Stories`
 * `author_id` references `Users`
+* index on [`author_id`, `story_id`], unique: true
 
 ## **`Response Claps`**
 | Column name | Data type | Details |
