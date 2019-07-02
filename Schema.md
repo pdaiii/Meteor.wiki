@@ -48,7 +48,7 @@
 | updated_at | datetime | not null |
 * `story_id` references `stories`
 * `author_id` references `users`
-* index on [story_id, author_id], unique: true
+* index on [`story_id`, `author_id`], unique: true
 
 # **`follows`**
 | Column name | Data type | Details |
@@ -60,7 +60,7 @@
 | updated_at | datetime | not null |
 * `followee_id` references `users`
 * `follower_id` references `users`
-* index on [followee_id, follower_id], unique: true
+* index on [`followee_id`, `follower_id`], unique: true
 
 # **`claps`**
 | Column name | Data type | Details |
@@ -74,4 +74,5 @@
 * `user_id` references `users`
 * `story_id` references `stories`
 * `response_id` references `responses`
-* index on [story_id, response_id], unique: true
+* index on `user_id`, unique: true
+* index on [`story_id`, `response_id`], unique: true
