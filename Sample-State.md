@@ -22,15 +22,11 @@
     users: {
       1: {
         id: 1,
-        username: 'rando_name',
-        userStories: [1],
-        likedStories: [2]
+        username: 'rando_name'
       },
       2: {
         id: 2,
-        username: 'rando_name',
-        userStories: '',
-        likedStories: ''
+        username: 'rando_name'
       }
     },
     responses: {
@@ -56,7 +52,8 @@
       }
     }
     tags: {
-      1: {storyId: 1}
+      1: {storyId: 1},
+      2: {storyId: 2}
     }
   },
   ui: {
