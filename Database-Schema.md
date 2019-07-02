@@ -86,10 +86,49 @@
 * index on [`followee_id`, `follower_id`], unique: true
 
 # **`Associations`**
+
 ## **`Users`**
 | Association | Primary Key | Foreign Key | Class Name |
-| --- | --- | --- | --- 
+| --- | --- | --- | --- |
 | `has_many :stories` | :id | :author_id | :Story |
-| `has_many :story_claps` | :id | clapper_id | :StoryClap |
+| `has_many :story_claps` | :id | :clapper_id | :StoryClap |
 | `has_many :responses` | :id | :author_id | :Story |
 | `has_many :response_claps` | :id | :clapper_id | :ResponseClap |
+
+## **`Stories`**
+| Association | Primary Key | Foreign Key | Class Name |
+| --- | --- | --- | --- |
+| `belongs_to :user` | :id | :author_id | :User |
+| `has_many :claps` | :id | :story_id | :StoryClap |
+| `has_many :responses` | :id | :story_id | :Response |
+| `has_many :tags` | :id | :story_id | :Tag |
+
+## **`Story Claps`**
+| Association | Primary Key | Foreign Key | Class Name |
+| --- | --- | --- | --- |
+| `belongs_to :user` | :id | :clapper_id | :User |
+| `belongs_to :story` | :id | :story_id | :Story |
+
+## **`Responses`**
+| Association | Primary Key | Foreign Key | Class Name |
+| --- | --- | --- | --- |
+| `belongs_to :user` | :id | :author_id | :User |
+| `belongs_to :story` | :id | :story_id | :User |
+| `has_many :claps` | :id | :story_id | :StoryClap |
+
+## **`Response Claps`**
+| Association | Primary Key | Foreign Key | Class Name |
+| --- | --- | --- | --- |
+| `belongs_to :user` | :id | :clapper_id | :User |
+| `belongs_to :response` | :id | :response_id | :Response |
+
+## **`Follows`**
+| Association | Primary Key | Foreign Key | Class Name |
+| --- | --- | --- | --- |
+| `belongs_to :followees` | :id | :followee_id | :User |
+| `has_many :followers` | :id | :follower_id | :User |
+
+## **`Tags`**
+| Association | Primary Key | Foreign Key | Class Name |
+| --- | --- | --- | --- |
+| `belongs_to :story` | :id | :story_id | :Story |
