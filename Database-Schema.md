@@ -1,6 +1,6 @@
 # **`Schema`**
 
-## **`users`**
+## **`Users`**
 | Column name | Data type | Details |
 | --- | --- | --- |
 | id | integer | not null, primary key | 
@@ -14,7 +14,7 @@
 * index on email, unique: true
 * index on session_token, unique: true
 
-## **`stories`**
+## **`Stories`**
 | Column name | Data type | Details |
 | --- | --- | --- |
 | id | integer | not null, primary key | 
@@ -23,10 +23,10 @@
 | author_id | integer | not null, indexed, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
-* `author_id` references `users`
+* `author_id` references `Users`
 * index on `author_id`
 
-## **`story claps`**
+## **`Story Claps`**
 | Column name | Data type | Details |
 | --- | --- | --- |
 | id | integer | not null, primary key | 
@@ -34,11 +34,11 @@
 | story_id | integer | not null, indexed, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
-* `clapper_id` references `users`
-* `story_id` references `story`
+* `clapper_id` references `Users`
+* `story_id` references `Story`
 * index on [`clapper_id`, `story_id`], unique: true
 
-## **`tags`**
+## **`Tags`**
 | Column name | Data type | Details |
 | --- | --- | --- |
 | id | integer | not null, primary key | 
@@ -46,10 +46,10 @@
 | story_id | integer | unique, indexed, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
-* `story_id` references `stories`
+* `story_id` references `Stories`
 * index on `story_id`
 
-## **`responses`**
+## **`Responses`**
 | Column name | Data type | Details |
 | --- | --- | --- |
 | id | integer | not null, primary key | 
@@ -58,10 +58,10 @@
 | author_id | integer | not null, indexed, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
-* `story_id` references `stories`
-* `author_id` references `users`
+* `story_id` references `Stories`
+* `author_id` references `Users`
 
-## **`response claps`**
+## **`Response Claps`**
 | Column name | Data type | Details |
 | --- | --- | --- |
 | id | integer | not null, primary key | 
@@ -69,11 +69,11 @@
 | response_id | integer | not null, indexed, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
-* `clapper_id` references `users`
-* `response_id` references `responses`
+* `clapper_id` references `Users`
+* `response_id` references `Responses`
 * index on [`clapper_id`, `response_id`], unique: true
 
-## **`follows`**
+## **`Follows`**
 | Column name | Data type | Details |
 | --- | --- | --- |
 | id | integer | not null, primary key | 
@@ -81,16 +81,15 @@
 | follower_id | integer | not null, indexed, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
-* `followee_id` references `users`
-* `follower_id` references `users`
+* `followee_id` references `Users`
+* `follower_id` references `Users`
 * index on [`followee_id`, `follower_id`], unique: true
 
 # **`Associations`**
-## **`users`**
-## **`follows`**
+## **`Users`**
 | Association | Primary Key | Foreign Key | Class Name |
-| --- | --- | --- | --- |
-| has_many :stories | :id | :author_id | :story |
-| has_many :story_claps | :id | :author_id | :story |
-| has_many :responses | :id | :author_id | :story |
-| has_many :response_claps | :id | :author_id | :story |
+| --- | --- | --- | --- 
+| `has_many :stories` | :id | :author_id | :Story |
+| `has_many :story_claps` | :id | clapper_id | :StoryClap |
+| `has_many :responses` | :id | :author_id | :Story |
+| `has_many :response_claps` | :id | :clapper_id | :ResponseClap |
