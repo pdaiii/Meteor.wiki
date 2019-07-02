@@ -3,7 +3,7 @@ Welcome to the Meteor (Medium Clone) wiki!
 # **Meteor Design Documents**
 [Meteor Live]()
 * [MVP List](https://github.com/pydai/Medium-Clone-App/wiki/MVP-List)
-* [Schema](https://github.com/pydai/Medium-Clone-App/wiki/Schema)
+* [Schema](https://github.com/pydai/Medium-Clone-App/wiki/Database-Schema)
 * [Sample State](https://github.com/pydai/Medium-Clone-App/wiki/Sample-State)
 * [Frontend routes and components](https://github.com/pydai/Medium-Clone-App/wiki/Front-End-Routes)
 * [Backend routes](https://github.com/pydai/Medium-Clone-App/wiki/Back-End-Routes)
