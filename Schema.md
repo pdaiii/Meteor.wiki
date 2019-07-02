@@ -31,7 +31,7 @@
 | --- | --- | --- |
 | id | integer | not null, primary key | 
 | description | string | not null |
-| story_id | integer | unique, foreign key |
+| story_id | integer | unique, indexed, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 * `story_id` references `stories`
@@ -66,10 +66,12 @@
 | Column name | Data type | Details |
 | --- | --- | --- |
 | id | integer | not null, primary key | 
+| user_id| integer | not null, indexed, foreign key |
 | story_id | integer | not null, indexed, foreign key |
 | response_id | integer | not null, indexed, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
+* `user_id` references `users`
 * `story_id` references `stories`
 * `response_id` references `responses`
 * index on [story_id, response_id], unique: true
