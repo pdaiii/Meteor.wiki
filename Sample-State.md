@@ -55,8 +55,8 @@
         storyId: 2
       }
     }
-    tags {
-      storyId: 1
+    tags: {
+      1: {storyId: 1}
     }
   },
   ui: {
