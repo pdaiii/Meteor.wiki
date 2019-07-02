@@ -30,12 +30,12 @@
 | Column name | Data type | Details |
 | --- | --- | --- |
 | id | integer | not null, primary key | 
-| clapper_id | integer | not null, indexed, foreign key |
 | story_id | integer | not null, indexed, foreign key |
+| clapper_id | integer | not null, indexed, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
-* `clapper_id` references `Users`
 * `story_id` references `Story`
+* `clapper_id` references `Users`
 * index on [`clapper_id`, `story_id`], unique: true
 
 ## **`Tags`**
@@ -66,12 +66,12 @@
 | Column name | Data type | Details |
 | --- | --- | --- |
 | id | integer | not null, primary key | 
-| clapper_id| integer | not null, indexed, foreign key |
 | response_id | integer | not null, indexed, foreign key |
+| clapper_id| integer | not null, indexed, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
-* `clapper_id` references `Users`
 * `response_id` references `Responses`
+* `clapper_id` references `Users`
 * index on [`clapper_id`, `response_id`], unique: true
 
 ## **`Follows`**
