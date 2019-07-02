@@ -1,7 +1,7 @@
 # **Database Schema**
 
 # **`users`**
-| column name | data type | details |
+| Column name | Data type | Details |
 | --- | --- | --- |
 | id | integer | not null, primary key | 
 | username | string | not null, indexed, unique |
@@ -14,12 +14,12 @@
 * index on email, unique: true
 * index on session_token, unique: true
 
-# **Stories**
-| column name | data type | details |
+# **`stories`**
+| Column name | Data type | Details |
 | --- | --- | --- |
 | id | integer | not null, primary key | 
 | title | string | not null, unique |
-| body | text |  |
+| body | text | not null |
 | author_id | integer | not null, indexed, foreign key |
 | tag_ids | integer | indexed, foreign key |
 | created_at | datetime | not null |
@@ -29,8 +29,8 @@
 * index on author_id
 * index on tag_ids
 
-# **Tags**
-| column name | data type | details |
+# **`tags`**
+| Column name | Data type | Details |
 | --- | --- | --- |
 | id | integer | not null, primary key | 
 | story_id | integer | unique, foreign key |
@@ -39,18 +39,8 @@
 * story_id references Stories
 * index on story_id
 
-# **Story Tags**
-| column name | data type | details |
-| --- | --- | --- |
-| id | integer | not null, primary key | 
-| story_id | integer | not null, primary key | 
-| tag_id | integer | not null, unique, primary key | 
-* story_id references Stories
-* tag_id references Tags
-* index on [story_id, tag_id], unique: true
-
-# **Responses**
-| column name | data type | details |
+# **`responses`**
+| Column name | Data type | Details |
 | --- | --- | --- |
 | id | integer | not null, primary key | 
 | body | text | not null |
@@ -65,8 +55,8 @@
 * index on [story_id, author_id], unique: true
 * index on claps, unique: true
 
-# **Follows**
-| column name | data type | details |
+# **`follows`**
+| Column name | Data type | Details |
 | --- | --- | --- |
 | id | integer | not null, primary key | 
 | followee_id | integer | not null, indexed, foreign key |
@@ -77,8 +67,8 @@
 * follower_id references Users
 * index on [followee_id, follower_id], unique: true
 
-# **Claps**
-| column name | data type | details |
+# **`claps`**
+| Column name | Data type | Details |
 | --- | --- | --- |
 | id | integer | not null, primary key | 
 | user_id | integer | not null, indexed, foreign key |
