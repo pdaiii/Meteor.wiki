@@ -1,7 +1,7 @@
 Welcome to the Meteor (Medium Clone) wiki!
 
 # **Meteor Design Documents**
-Meteor Live(Fake link)
+[Meteor Live]()
 * [MVP List](https://github.com/pydai/Medium-Clone-App/wiki/MVP-List)
 * [Schema](https://github.com/pydai/Medium-Clone-App/wiki/Schema)
 * [Sample State](https://github.com/pydai/Medium-Clone-App/wiki/Sample-State)
