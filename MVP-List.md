@@ -22,18 +22,20 @@ Meteor (Medium clone) is a social media application that enables users to write 
 * Logged in user can view comments page
 * Logged in users cannot delete previous comment
 
-### **5. Follows and Feed (07/09/2019, 1 days)**
-* Logged in users can follow other users
+### **5. Feed (07/09/2019, 1 days)**
 * Logged in users have a feed of stories from users they follow
+
+### **6. Story Claps/Response Claps (07/10/2019, 1 days)**
+* Logged in users can clap for stories and comments
+* The clap count is displayed for stories and comments
+* Users cannot unclap stories or comments, but can clap as many times
+
+### **6. Follows (07/11/2019, 1 days)**
+* Logged in users can follow other users
 * Logged in users can see who they follow
 * Logged in users cannot see who follow them
 
-### **6. Likes (07/10/2019, 1 days)**
-* Logged in users can like stories and comments
-* The like count is displayed for stories and comments
-* Users cannot unlike stories or comments, but can like as many times
-
-### **7. Production README (07/11/2018, 0.5 days)**
+### **7. Production README (07/12/2018, 0.5 days)**
 
 * Bonus: Topics/categories
 * Bonus: Bookmarks
