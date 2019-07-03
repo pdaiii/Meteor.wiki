@@ -6,7 +6,7 @@
         id: 1,
         title: 'My Story',
         body: 'This is my story.',
-        authorID: 1,
+        authorId: 1,
         imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
       },
       2: {
@@ -24,7 +24,7 @@
       },
       2: {
         id: 2,
-        username: 'rando_name'
+        username: 'rando_namo'
       }
     },
     responses: {
@@ -38,8 +38,8 @@
     follows: {
       1: {
         id: 1,
-        followeeID: 2,
-        followerID: 1
+        userId: 2,
+        followerId: 1
       }
     },
     claps: {
@@ -50,8 +50,14 @@
       }
     }
     tags: {
-      1: {storyId: 1},
-      2: {storyId: 2}
+      1: {
+        description: 'Politics',
+        storyId: 1
+      },
+      2: {
+        description: 'Sports',
+        storyId: 2
+      }
     }
   },
   ui: {
