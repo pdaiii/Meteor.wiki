@@ -1,7 +1,7 @@
 Welcome to the Meteor (Medium Clone) wiki! Meteor is a social media application that enables users to write stories that can be liked by and commented on by other users.
 
 # **Meteor Design Documents**
-[Meteor Live]()
+[Meteor Live](https://meteor-fsp.herokuapp.com/)
 * [MVP List](https://github.com/pydai/Medium-Clone-App/wiki/MVP-List)
 * [Schema](https://github.com/pydai/Medium-Clone-App/wiki/Database-Schema)
 * [Sample State](https://github.com/pydai/Medium-Clone-App/wiki/Sample-State)
