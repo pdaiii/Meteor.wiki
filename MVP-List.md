@@ -19,8 +19,8 @@ Meteor (Medium clone) is a social media application that enables users to write 
 ### **4. Comments (07/08/2019, 2 days)**
 * Logged in users can write comments
 * Comments are logged onto the post's page
-* Logged in user can view comments page
-* Logged in users cannot delete previous comment
+* Logged in user can view comments on user pages
+* Logged in users can delete their own comments
 
 ### **5. Feed (07/09/2019, 1 days)**
 * Logged in users have a feed of stories from users they follow
