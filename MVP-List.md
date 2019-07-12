@@ -30,12 +30,12 @@ Meteor (Medium clone) is a social media application that enables users to write 
 * The clap count is displayed for stories and comments
 * Users cannot unclap stories or comments, but can clap as many times
 
-### **6. Follows (07/11/2019, 1 days)**
+### **7. Follows (07/11/2019, 1 days)**
 * Logged in users can follow other users
 * Logged in users can see who they follow
 * Logged in users cannot see who follow them
 
-### **7. Production README (07/12/2018, 0.5 days)**
+### **8. Production README (07/12/2018, 0.5 days)**
 
 * Bonus: Topics/categories
 * Bonus: Bookmarks
