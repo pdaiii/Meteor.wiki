@@ -7,24 +7,28 @@
         title: 'My Story',
         body: 'This is my story.',
         authorId: 1,
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+        image: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg",
+        response_ids: [1],
+        created_at: "2019-07-09T05:44:51.952Z"
       },
       2: {
         id: 2,
         title: 'Different Story',
         body: 'This is not my story.',
         authorId: 2,
-        imgURL: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+        image: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg",
+        response_ids: [],
+        created_at: "2019-07-09T05:48:26.728Z"
       }
     },
     users: {
       1: {
         id: 1,
-        username: 'rando_name'
+        username: 'guest user'
       },
       2: {
         id: 2,
-        username: 'rando_namo'
+        username: 'rando_nam'
       }
     },
     responses: {
