@@ -36,6 +36,6 @@ Meteor (Medium clone) is a social media application that enables users to write 
 * Logged in users cannot see who follow them
 
 ### **8. Production README (07/12/2018, 0.5 days)**
-
+* Bonus: User Activity Notifications
 * Bonus: Topics/categories
 * Bonus: Bookmarks
