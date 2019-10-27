@@ -1,4 +1,4 @@
-Welcome to the Meteor (Medium Clone) wiki! Meteor is a social media application that enables writers to create stories that can be liked by and commented on by other users.
+Welcome to Meteor wiki! Meteor is a social media web application inspired by Medium, that enables writers to create stories that can be liked by and commented on by other users.
 
 # **Meteor Design Documents**
 [Meteor Live](https://meteor-fsp.herokuapp.com/)
